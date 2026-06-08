@@ -5,6 +5,8 @@ NetFlash is a secure connection automator designed to handle captive portal auth
 
 This repository is strictly used for distributing the compiled, stable releases of the NetFlash application.
 
+🌐 **Official Website & Changelogs:** [https://netflash-pro.web.app](https://netflash-pro.web.app)
+
 ## Features
 - **Local Automation**: Securely stores your credentials in an encrypted local configuration file.
 - **Cloud Pool Integration**: If you run out of local credentials, NetFlash can securely fetch community-shared fallback credentials from a global Firebase database.
